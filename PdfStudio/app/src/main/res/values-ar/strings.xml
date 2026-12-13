@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PDF Studio</string>
+    <string name="open_pdf">فتح ملف PDF</string>
+    <string name="recent_files">الملفات الأخيرة</string>
+    <string name="no_recent">لا توجد ملفات حديثة بعد.\nاضغط «فتح ملف PDF» للبدء.</string>
+    <string name="tools">الأدوات</string>
+    <string name="back">رجوع</string>
+    <string name="more">المزيد</string>
+    <string name="night_mode">الوضع الليلي</string>
+    <string name="page_of">%1$d / %2$d</string>
+    <string name="loading">جارٍ التحميل…</string>
+    <string name="error_generic">حدث خطأ ما.</string>
+    <string name="error_password">هذا الملف محمي بكلمة مرور. دعم كلمات المرور قادم قريباً.</string>
+    <string name="error_open">تعذّر فتح هذا الملف.</string>
+    <string name="cancel">إلغاء</string>
+    <string name="start">ابدأ</string>
+    <string name="saved">تم الحفظ بنجاح</string>
+
+    <string name="tool_merge">دمج ملفات PDF</string>
+    <string name="tool_merge_desc">ادمج عدة ملفات في ملف واحد</string>
+    <string name="tool_extract">استخراج صفحات</string>
+    <string name="tool_extract_desc">احتفظ بالصفحات التي تختارها فقط</string>
+    <string name="tool_delete">حذف صفحات</string>
+    <string name="tool_delete_desc">أزل الصفحات غير المرغوبة</string>
+    <string name="tool_rotate">تدوير الصفحات</string>
+    <string name="tool_rotate_desc">دوّر كل الصفحات أو صفحات محددة</string>
+    <string name="pages_label">الصفحات (مثال: 1-3, 5, 8-10)</string>
+    <string name="pages_label_optional">الصفحات (فارغ = كل الصفحات)</string>
+    <string name="rotation_label">زاوية التدوير</string>
+    <string name="error_need_two">اختر ملفَّي PDF على الأقل.</string>
+    <string name="error_pages_empty">أدخل الصفحات المطلوبة.</string>
+    <string name="error_pages_invalid">نطاق صفحات غير صالح: %1$s</string>
+    <string name="error_pages_out_of_range">الصفحة %1$d خارج النطاق 1–%2$d.</string>
+    <string name="error_delete_all">لا يمكن حذف جميع الصفحات.</string>
+</resources>

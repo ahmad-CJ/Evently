@@ -1,0 +1,4 @@
+-dontwarn com.gemalto.jp2.**
+-dontwarn org.apache.pdfbox.**
+-keep class com.tom_roush.pdfbox.** { *; }
+-keep class com.tom_roush.fontbox.** { *; }
